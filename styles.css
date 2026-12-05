@@ -36,3 +36,45 @@ footer{border-top:1px solid var(--line);padding:28px 7%;display:flex;justify-con
 .work-note{max-width:900px;margin:18px auto 0;text-align:center;color:var(--muted);font-size:13px;font-style:italic;line-height:1.7}
 
 .art-subtitle{display:block;color:var(--muted);font-size:12px;letter-spacing:1px;margin-top:5px}
+
+
+/* Contact and legal pages */
+nav a[aria-current="page"]{color:var(--accent)}
+.legal-page{max-width:900px;min-height:62vh;margin:0 auto;padding:75px 7% 95px}
+.legal-page .section-heading h1{font-size:clamp(38px,5vw,58px);font-weight:normal}
+.contact-page .section-heading{margin:70px auto 55px}
+.contact-address{text-align:center;padding:30px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-address .eyebrow{margin-bottom:14px}
+.contact-address>a{font-size:clamp(19px,3vw,25px);color:var(--dark);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:5px}
+.contact-address>a:hover,.legal-copy a:hover{color:var(--accent)}
+.legal-copy{max-width:650px;line-height:1.9}
+.legal-copy h2{font-size:21px;font-weight:normal;margin:34px 0 12px}
+.legal-copy p{margin:0 0 20px;color:var(--muted)}
+.legal-copy strong{color:var(--dark);font-weight:normal}
+.legal-copy a{border-bottom:1px solid var(--accent)}
+.address-placeholder{padding:14px 16px;border:1px dashed var(--accent);background:rgba(197,164,109,.08)}
+.draft-notice{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font:11px/1.7 Arial,sans-serif;letter-spacing:.3px}
+.footer-legal{margin-left:auto;text-decoration:none}
+.footer-legal:hover{color:var(--accent)}
+@media(max-width:650px){.legal-page{padding:55px 7% 70px}.contact-page .section-heading{margin:50px auto 40px}.footer-legal{margin-left:0}}
+
+
+/* Contact and legal pages */
+nav a[aria-current="page"]{color:var(--accent)}
+.legal-page{max-width:900px;min-height:62vh;margin:0 auto;padding:75px 7% 95px}
+.legal-page .section-heading h1{font-size:clamp(38px,5vw,58px);font-weight:normal}
+.contact-page .section-heading{margin:70px auto 55px}
+.contact-address{text-align:center;padding:30px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-address .eyebrow{margin-bottom:14px}
+.contact-address>a{font-size:clamp(19px,3vw,25px);color:var(--dark);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:5px}
+.contact-address>a:hover,.legal-copy a:hover{color:var(--accent)}
+.legal-copy{max-width:650px;line-height:1.9}
+.legal-copy h2{font-size:21px;font-weight:normal;margin:34px 0 12px}
+.legal-copy p{margin:0 0 20px;color:var(--muted)}
+.legal-copy strong{color:var(--dark);font-weight:normal}
+.legal-copy a{border-bottom:1px solid var(--accent)}
+.address-placeholder{padding:14px 16px;border:1px dashed var(--accent);background:rgba(197,164,109,.08)}
+.draft-notice{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font:11px/1.7 Arial,sans-serif;letter-spacing:.3px}
+.footer-legal{margin-left:auto;text-decoration:none}
+.footer-legal:hover{color:var(--accent)}
+@media(max-width:650px){.legal-page{padding:55px 7% 70px}.contact-page .section-heading{margin:50px auto 40px}.footer-legal{margin-left:0}}
