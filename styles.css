@@ -87,3 +87,4 @@ nav a[aria-current="page"]{color:var(--accent)}
 .category-image.category-formulas{background-image:url("images/category-formulas.jpg")}
 .category-image.category-kitchen{background-image:url("images/category-kitchen.jpg")}
 .category-image span{position:relative;z-index:1;color:rgba(255,255,255,.92);text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.category-image span{display:none!important}
