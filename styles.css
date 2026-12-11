@@ -16,7 +16,7 @@ nav a:hover,.category-card:hover h3,.art-card:hover h3{color:var(--accent)}
 .discover{margin-top:38px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--dark);padding-bottom:8px}
 .section{padding:85px 7%}.section-heading{margin-bottom:42px}.section-heading h2{font-size:clamp(36px,5vw,58px);font-weight:normal}.section-heading p{margin-top:12px;color:var(--muted);font-size:15px}.centered-heading{text-align:center}
 .category-grid,.art-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 30px}
-.category-card,.art-card{display:block}.category-image{aspect-ratio:4/3;background:#e8e1d6;overflow:hidden}.category-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}.category-card:hover .category-image img{transform:scale(1.025)}
+.category-card,.art-card{display:block}.category-image{aspect-ratio:4/3;background:#e8e1d6;display:flex;align-items:center;justify-content:center;overflow:hidden}.category-image span{font-size:42px;font-style:italic;color:rgba(55,51,45,.55)}
 .category-info{padding-top:17px}.category-info h3{font-size:26px;font-weight:normal}.category-info p{margin-top:7px;color:var(--muted);font-size:14px}
 .art-thumb{width:100%;aspect-ratio:4/3;background:#e8e1d6;display:flex;align-items:center;justify-content:center;overflow:hidden}.art-thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .art-card h3{font-size:25px;font-weight:normal;margin-top:15px}.art-card p{margin-top:6px;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:1.5px}
