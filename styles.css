@@ -78,3 +78,12 @@ nav a[aria-current="page"]{color:var(--accent)}
 .footer-legal{margin-left:auto;text-decoration:none}
 .footer-legal:hover{color:var(--accent)}
 @media(max-width:650px){.legal-page{padding:55px 7% 70px}.contact-page .section-heading{margin:50px auto 40px}.footer-legal{margin-left:0}}
+
+
+/* Homepage category photography */
+.category-image{position:relative;background-size:cover;background-position:center;background-repeat:no-repeat}
+.category-image.category-art{background-image:url("images/category-art.jpg")}
+.category-image.category-objects{background-image:url("images/category-objects.jpg")}
+.category-image.category-formulas{background-image:url("images/category-formulas.jpg")}
+.category-image.category-kitchen{background-image:url("images/category-kitchen.jpg")}
+.category-image span{position:relative;z-index:1;color:rgba(255,255,255,.92);text-shadow:0 1px 8px rgba(0,0,0,.55)}
